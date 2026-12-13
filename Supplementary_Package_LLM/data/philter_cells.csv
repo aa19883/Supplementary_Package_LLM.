@@ -1,0 +1,386 @@
+study_key,paper_label,table13_row,pdf_page,strategy,year,citation_count,metric,final,draft_arbitrated,model_a_o4mini,model_b_gemini,evidence_class,transcribed_final,transcribed_draft,reconciled,source_sha256
+prasad2025pdsmv3,PDSMV3-DCRNN [82],1,22,Feature,2025,5,F1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+prasad2025pdsmv3,PDSMV3-DCRNN [82],1,22,Feature,2025,5,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+prasad2025pdsmv3,PDSMV3-DCRNN [82],1,22,Feature,2025,5,F3,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+prasad2025pdsmv3,PDSMV3-DCRNN [82],1,22,Feature,2025,5,F4,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+prasad2025pdsmv3,PDSMV3-DCRNN [82],1,22,Feature,2025,5,S1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+prasad2025pdsmv3,PDSMV3-DCRNN [82],1,22,Feature,2025,5,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+prasad2025pdsmv3,PDSMV3-DCRNN [82],1,22,Feature,2025,5,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+akccam2025development,Akçam et al. [5],2,22,Feature,2025,0,F1,Low,Low,Low,Medium,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+akccam2025development,Akçam et al. [5],2,22,Feature,2025,0,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+akccam2025development,Akçam et al. [5],2,22,Feature,2025,0,F3,Low,Low,Low,High,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+akccam2025development,Akçam et al. [5],2,22,Feature,2025,0,F4,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+akccam2025development,Akçam et al. [5],2,22,Feature,2025,0,S1,Low,Low,Low,Medium,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+akccam2025development,Akçam et al. [5],2,22,Feature,2025,0,S2,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+akccam2025development,Akçam et al. [5],2,22,Feature,2025,0,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+kavya2025multimodal,Kavya et al. [52],3,22,Feature,2025,0,F1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+kavya2025multimodal,Kavya et al. [52],3,22,Feature,2025,0,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+kavya2025multimodal,Kavya et al. [52],3,22,Feature,2025,0,F3,Medium,High,Low,High,figure-read,Medium,High,yes,6dd08e9927a2265a
+kavya2025multimodal,Kavya et al. [52],3,22,Feature,2025,0,F4,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+kavya2025multimodal,Kavya et al. [52],3,22,Feature,2025,0,S1,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+kavya2025multimodal,Kavya et al. [52],3,22,Feature,2025,0,S2,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+kavya2025multimodal,Kavya et al. [52],3,22,Feature,2025,0,S3,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+remya2025bgl,BGL-PhishNet [86],4,22,Feature,2025,0,F1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+remya2025bgl,BGL-PhishNet [86],4,22,Feature,2025,0,F2,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+remya2025bgl,BGL-PhishNet [86],4,22,Feature,2025,0,F3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+remya2025bgl,BGL-PhishNet [86],4,22,Feature,2025,0,F4,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+remya2025bgl,BGL-PhishNet [86],4,22,Feature,2025,0,S1,Low,Low,Low,Medium,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+remya2025bgl,BGL-PhishNet [86],4,22,Feature,2025,0,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+remya2025bgl,BGL-PhishNet [86],4,22,Feature,2025,0,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+xie2025scalable,SPWDM [110],5,22,Feature,2025,0,F1,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+xie2025scalable,SPWDM [110],5,22,Feature,2025,0,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+xie2025scalable,SPWDM [110],5,22,Feature,2025,0,F3,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+xie2025scalable,SPWDM [110],5,22,Feature,2025,0,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+xie2025scalable,SPWDM [110],5,22,Feature,2025,0,S1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+xie2025scalable,SPWDM [110],5,22,Feature,2025,0,S2,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+xie2025scalable,SPWDM [110],5,22,Feature,2025,0,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+zhang2025adaptpud,AdaptPUD [113],6,22,Feature,2025,0,F1,Medium,Medium,Medium,High,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+zhang2025adaptpud,AdaptPUD [113],6,22,Feature,2025,0,F2,Low,Low,Low,Medium,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+zhang2025adaptpud,AdaptPUD [113],6,22,Feature,2025,0,F3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+zhang2025adaptpud,AdaptPUD [113],6,22,Feature,2025,0,F4,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+zhang2025adaptpud,AdaptPUD [113],6,22,Feature,2025,0,S1,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+zhang2025adaptpud,AdaptPUD [113],6,22,Feature,2025,0,S2,Medium,High,Low,High,figure-read,Medium,High,yes,6dd08e9927a2265a
+zhang2025adaptpud,AdaptPUD [113],6,22,Feature,2025,0,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+feng2024application,Feng et al. [36],7,22,Feature,2024,115,F1,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+feng2024application,Feng et al. [36],7,22,Feature,2024,115,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+feng2024application,Feng et al. [36],7,22,Feature,2024,115,F3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+feng2024application,Feng et al. [36],7,22,Feature,2024,115,F4,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+feng2024application,Feng et al. [36],7,22,Feature,2024,115,S1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+feng2024application,Feng et al. [36],7,22,Feature,2024,115,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+feng2024application,Feng et al. [36],7,22,Feature,2024,115,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+opara2024look,WebPhish [77],8,22,Feature,2024,57,F1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+opara2024look,WebPhish [77],8,22,Feature,2024,57,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+opara2024look,WebPhish [77],8,22,Feature,2024,57,F3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+opara2024look,WebPhish [77],8,22,Feature,2024,57,F4,Medium,Medium,Medium,High,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+opara2024look,WebPhish [77],8,22,Feature,2024,57,S1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+opara2024look,WebPhish [77],8,22,Feature,2024,57,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+opara2024look,WebPhish [77],8,22,Feature,2024,57,S3,High,Low,Low,Low,figure-read,High,Low,yes,6dd08e9927a2265a
+sahingoz2024dephides,DEPHIDES [87],9,22,Feature,2024,37,F1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+sahingoz2024dephides,DEPHIDES [87],9,22,Feature,2024,37,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+sahingoz2024dephides,DEPHIDES [87],9,22,Feature,2024,37,F3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+sahingoz2024dephides,DEPHIDES [87],9,22,Feature,2024,37,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+sahingoz2024dephides,DEPHIDES [87],9,22,Feature,2024,37,S1,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+sahingoz2024dephides,DEPHIDES [87],9,22,Feature,2024,37,S2,Low,Low,Low,Medium,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+sahingoz2024dephides,DEPHIDES [87],9,22,Feature,2024,37,S3,High,Low,High,Low,figure-read,High,Low,yes,6dd08e9927a2265a
+alsubaei2024enhancing,RNT-J [9],10,22,Feature,2024,34,F1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+alsubaei2024enhancing,RNT-J [9],10,22,Feature,2024,34,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+alsubaei2024enhancing,RNT-J [9],10,22,Feature,2024,34,F3,Medium,Medium,Medium,Low,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+alsubaei2024enhancing,RNT-J [9],10,22,Feature,2024,34,F4,High,Medium,Medium,High,text-pair,High,Medium,yes,6dd08e9927a2265a
+alsubaei2024enhancing,RNT-J [9],10,22,Feature,2024,34,S1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+alsubaei2024enhancing,RNT-J [9],10,22,Feature,2024,34,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+alsubaei2024enhancing,RNT-J [9],10,22,Feature,2024,34,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+van2024applicability,Geest et al. [101],11,22,Feature,2024,21,F1,Low,Low,Low,Medium,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+van2024applicability,Geest et al. [101],11,22,Feature,2024,21,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+van2024applicability,Geest et al. [101],11,22,Feature,2024,21,F3,Low,Low,Low,Medium,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+van2024applicability,Geest et al. [101],11,22,Feature,2024,21,F4,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+van2024applicability,Geest et al. [101],11,22,Feature,2024,21,S1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+van2024applicability,Geest et al. [101],11,22,Feature,2024,21,S2,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+van2024applicability,Geest et al. [101],11,22,Feature,2024,21,S3,High,Low,Low,Low,text-pair,High,Low,yes,6dd08e9927a2265a
+asiri2024phishingrtds,PhishingRTDS [13],12,22,Feature,2024,15,F1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+asiri2024phishingrtds,PhishingRTDS [13],12,22,Feature,2024,15,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+asiri2024phishingrtds,PhishingRTDS [13],12,22,Feature,2024,15,F3,Low,Medium,Low,Medium,text-pair,Low,Medium,yes,6dd08e9927a2265a
+asiri2024phishingrtds,PhishingRTDS [13],12,22,Feature,2024,15,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+asiri2024phishingrtds,PhishingRTDS [13],12,22,Feature,2024,15,S1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+asiri2024phishingrtds,PhishingRTDS [13],12,22,Feature,2024,15,S2,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+asiri2024phishingrtds,PhishingRTDS [13],12,22,Feature,2024,15,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+schesny2024enhancing,Schesny et al. [92],13,22,Feature,2024,3,F1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+schesny2024enhancing,Schesny et al. [92],13,22,Feature,2024,3,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+schesny2024enhancing,Schesny et al. [92],13,22,Feature,2024,3,F3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+schesny2024enhancing,Schesny et al. [92],13,22,Feature,2024,3,F4,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+schesny2024enhancing,Schesny et al. [92],13,22,Feature,2024,3,S1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+schesny2024enhancing,Schesny et al. [92],13,22,Feature,2024,3,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+schesny2024enhancing,Schesny et al. [92],13,22,Feature,2024,3,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+sakazi2024stfl,STFL [90],14,22,Feature,2024,2,F1,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+sakazi2024stfl,STFL [90],14,22,Feature,2024,2,F2,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+sakazi2024stfl,STFL [90],14,22,Feature,2024,2,F3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+sakazi2024stfl,STFL [90],14,22,Feature,2024,2,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+sakazi2024stfl,STFL [90],14,22,Feature,2024,2,S1,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+sakazi2024stfl,STFL [90],14,22,Feature,2024,2,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+sakazi2024stfl,STFL [90],14,22,Feature,2024,2,S3,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+karim2023phishing,LSD [51],15,22,Feature,2023,127,F1,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+karim2023phishing,LSD [51],15,22,Feature,2023,127,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+karim2023phishing,LSD [51],15,22,Feature,2023,127,F3,Low,Medium,Low,Medium,text-pair,Low,Medium,yes,6dd08e9927a2265a
+karim2023phishing,LSD [51],15,22,Feature,2023,127,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+karim2023phishing,LSD [51],15,22,Feature,2023,127,S1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+karim2023phishing,LSD [51],15,22,Feature,2023,127,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+karim2023phishing,LSD [51],15,22,Feature,2023,127,S3,High,Low,Low,Low,text-pair,High,Low,yes,6dd08e9927a2265a
+bahaghighat2023high,Bahaghighat et al. [14],16,22,Feature,2023,44,F1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+bahaghighat2023high,Bahaghighat et al. [14],16,22,Feature,2023,44,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+bahaghighat2023high,Bahaghighat et al. [14],16,22,Feature,2023,44,F3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+bahaghighat2023high,Bahaghighat et al. [14],16,22,Feature,2023,44,F4,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+bahaghighat2023high,Bahaghighat et al. [14],16,22,Feature,2023,44,S1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+bahaghighat2023high,Bahaghighat et al. [14],16,22,Feature,2023,44,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+bahaghighat2023high,Bahaghighat et al. [14],16,22,Feature,2023,44,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+jalil2023highly,Jalil et al. [47],17,22,Feature,2023,42,F1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+jalil2023highly,Jalil et al. [47],17,22,Feature,2023,42,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+jalil2023highly,Jalil et al. [47],17,22,Feature,2023,42,F3,Medium,Medium,Medium,Low,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+jalil2023highly,Jalil et al. [47],17,22,Feature,2023,42,F4,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+jalil2023highly,Jalil et al. [47],17,22,Feature,2023,42,S1,Low,Low,Medium,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+jalil2023highly,Jalil et al. [47],17,22,Feature,2023,42,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+jalil2023highly,Jalil et al. [47],17,22,Feature,2023,42,S3,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+wang2023large,PhishBERT [104],18,22,Feature,2023,32,F1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+wang2023large,PhishBERT [104],18,22,Feature,2023,32,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+wang2023large,PhishBERT [104],18,22,Feature,2023,32,F3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+wang2023large,PhishBERT [104],18,22,Feature,2023,32,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+wang2023large,PhishBERT [104],18,22,Feature,2023,32,S1,Low,Low,Low,Medium,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+wang2023large,PhishBERT [104],18,22,Feature,2023,32,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+wang2023large,PhishBERT [104],18,22,Feature,2023,32,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+he2023method,Tiny-BERT [40],19,22,Feature,2023,17,F1,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+he2023method,Tiny-BERT [40],19,22,Feature,2023,17,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+he2023method,Tiny-BERT [40],19,22,Feature,2023,17,F3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+he2023method,Tiny-BERT [40],19,22,Feature,2023,17,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+he2023method,Tiny-BERT [40],19,22,Feature,2023,17,S1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+he2023method,Tiny-BERT [40],19,22,Feature,2023,17,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+he2023method,Tiny-BERT [40],19,22,Feature,2023,17,S3,High,Low,Low,Low,text-pair,High,Low,yes,6dd08e9927a2265a
+almomani2022phishing,Almomani et al. [7],20,22,Feature,2022,189,F1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+almomani2022phishing,Almomani et al. [7],20,22,Feature,2022,189,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+almomani2022phishing,Almomani et al. [7],20,22,Feature,2022,189,F3,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+almomani2022phishing,Almomani et al. [7],20,22,Feature,2022,189,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+almomani2022phishing,Almomani et al. [7],20,22,Feature,2022,189,S1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+almomani2022phishing,Almomani et al. [7],20,22,Feature,2022,189,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+almomani2022phishing,Almomani et al. [7],20,22,Feature,2022,189,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+sanchez2022phishing,Sánchez et al. [91],21,22,Feature,2022,84,F1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+sanchez2022phishing,Sánchez et al. [91],21,22,Feature,2022,84,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+sanchez2022phishing,Sánchez et al. [91],21,22,Feature,2022,84,F3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+sanchez2022phishing,Sánchez et al. [91],21,22,Feature,2022,84,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+sanchez2022phishing,Sánchez et al. [91],21,22,Feature,2022,84,S1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+sanchez2022phishing,Sánchez et al. [91],21,22,Feature,2022,84,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+sanchez2022phishing,Sánchez et al. [91],21,22,Feature,2022,84,S3,High,High,Low,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+kalabarige2022multilayer,MLSELM [50],22,22,Feature,2022,57,F1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+kalabarige2022multilayer,MLSELM [50],22,22,Feature,2022,57,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+kalabarige2022multilayer,MLSELM [50],22,22,Feature,2022,57,F3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+kalabarige2022multilayer,MLSELM [50],22,22,Feature,2022,57,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+kalabarige2022multilayer,MLSELM [50],22,22,Feature,2022,57,S1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+kalabarige2022multilayer,MLSELM [50],22,22,Feature,2022,57,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+kalabarige2022multilayer,MLSELM [50],22,22,Feature,2022,57,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+alani2022phishnot,PhishNOT [6],23,22,Feature,2022,52,F1,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+alani2022phishnot,PhishNOT [6],23,22,Feature,2022,52,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+alani2022phishnot,PhishNOT [6],23,22,Feature,2022,52,F3,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+alani2022phishnot,PhishNOT [6],23,22,Feature,2022,52,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+alani2022phishnot,PhishNOT [6],23,22,Feature,2022,52,S1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+alani2022phishnot,PhishNOT [6],23,22,Feature,2022,52,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+alani2022phishnot,PhishNOT [6],23,22,Feature,2022,52,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+apruzzese2022mitigating,POC [11],24,22,Feature,2022,25,F1,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+apruzzese2022mitigating,POC [11],24,22,Feature,2022,25,F2,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+apruzzese2022mitigating,POC [11],24,22,Feature,2022,25,F3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+apruzzese2022mitigating,POC [11],24,22,Feature,2022,25,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+apruzzese2022mitigating,POC [11],24,22,Feature,2022,25,S1,Low,Low,Low,Medium,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+apruzzese2022mitigating,POC [11],24,22,Feature,2022,25,S2,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+apruzzese2022mitigating,POC [11],24,22,Feature,2022,25,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+gupta2021novel,Gupta et al. [38],25,22,Feature,2021,223,F1,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+gupta2021novel,Gupta et al. [38],25,22,Feature,2021,223,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+gupta2021novel,Gupta et al. [38],25,22,Feature,2021,223,F3,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+gupta2021novel,Gupta et al. [38],25,22,Feature,2021,223,F4,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+gupta2021novel,Gupta et al. [38],25,22,Feature,2021,223,S1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+gupta2021novel,Gupta et al. [38],25,22,Feature,2021,223,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+gupta2021novel,Gupta et al. [38],25,22,Feature,2021,223,S3,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+tang2021deep,Mahmoud et al. [98],26,22,Feature,2021,94,F1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+tang2021deep,Mahmoud et al. [98],26,22,Feature,2021,94,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+tang2021deep,Mahmoud et al. [98],26,22,Feature,2021,94,F3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+tang2021deep,Mahmoud et al. [98],26,22,Feature,2021,94,F4,Medium,Medium,Medium,High,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+tang2021deep,Mahmoud et al. [98],26,22,Feature,2021,94,S1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+tang2021deep,Mahmoud et al. [98],26,22,Feature,2021,94,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+tang2021deep,Mahmoud et al. [98],26,22,Feature,2021,94,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+xiao2021phishing,Xiao et al. [109],27,22,Feature,2021,73,F1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+xiao2021phishing,Xiao et al. [109],27,22,Feature,2021,73,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+xiao2021phishing,Xiao et al. [109],27,22,Feature,2021,73,F3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+xiao2021phishing,Xiao et al. [109],27,22,Feature,2021,73,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+xiao2021phishing,Xiao et al. [109],27,22,Feature,2021,73,S1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+xiao2021phishing,Xiao et al. [109],27,22,Feature,2021,73,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+xiao2021phishing,Xiao et al. [109],27,22,Feature,2021,73,S3,High,Low,Low,Low,text-pair,High,Low,yes,6dd08e9927a2265a
+wei2020accurate,Wei et al. [105],28,22,Feature,2020,221,F1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+wei2020accurate,Wei et al. [105],28,22,Feature,2020,221,F2,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+wei2020accurate,Wei et al. [105],28,22,Feature,2020,221,F3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+wei2020accurate,Wei et al. [105],28,22,Feature,2020,221,F4,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+wei2020accurate,Wei et al. [105],28,22,Feature,2020,221,S1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+wei2020accurate,Wei et al. [105],28,22,Feature,2020,221,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+wei2020accurate,Wei et al. [105],28,22,Feature,2020,221,S3,High,High,Low,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+alsariera2020ai,LBET [8],29,22,Feature,2020,201,F1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+alsariera2020ai,LBET [8],29,22,Feature,2020,201,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+alsariera2020ai,LBET [8],29,22,Feature,2020,201,F3,Low,Low,Low,Medium,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+alsariera2020ai,LBET [8],29,22,Feature,2020,201,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+alsariera2020ai,LBET [8],29,22,Feature,2020,201,S1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+alsariera2020ai,LBET [8],29,22,Feature,2020,201,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+alsariera2020ai,LBET [8],29,22,Feature,2020,201,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+sahingoz2019machine,Sahingoz et al. [88],30,22,Feature,2019,839,F1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+sahingoz2019machine,Sahingoz et al. [88],30,22,Feature,2019,839,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+sahingoz2019machine,Sahingoz et al. [88],30,22,Feature,2019,839,F3,Low,Low,Low,Medium,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+sahingoz2019machine,Sahingoz et al. [88],30,22,Feature,2019,839,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+sahingoz2019machine,Sahingoz et al. [88],30,22,Feature,2019,839,S1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+sahingoz2019machine,Sahingoz et al. [88],30,22,Feature,2019,839,S2,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+sahingoz2019machine,Sahingoz et al. [88],30,22,Feature,2019,839,S3,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+yang2019phishing,MFPD [111],31,22,Feature,2019,324,F1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+yang2019phishing,MFPD [111],31,22,Feature,2019,324,F2,Medium,Low,Low,Medium,text-pair,Medium,Low,yes,6dd08e9927a2265a
+yang2019phishing,MFPD [111],31,22,Feature,2019,324,F3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+yang2019phishing,MFPD [111],31,22,Feature,2019,324,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+yang2019phishing,MFPD [111],31,22,Feature,2019,324,S1,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+yang2019phishing,MFPD [111],31,22,Feature,2019,324,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+yang2019phishing,MFPD [111],31,22,Feature,2019,324,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+rao2019detection,Rao et al. [84],32,22,Feature,2019,316,F1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+rao2019detection,Rao et al. [84],32,22,Feature,2019,316,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+rao2019detection,Rao et al. [84],32,22,Feature,2019,316,F3,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+rao2019detection,Rao et al. [84],32,22,Feature,2019,316,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+rao2019detection,Rao et al. [84],32,22,Feature,2019,316,S1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+rao2019detection,Rao et al. [84],32,22,Feature,2019,316,S2,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+rao2019detection,Rao et al. [84],32,22,Feature,2019,316,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+li2019stacking,Li et al. [62],33,22,Feature,2019,266,F1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+li2019stacking,Li et al. [62],33,22,Feature,2019,266,F2,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+li2019stacking,Li et al. [62],33,22,Feature,2019,266,F3,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+li2019stacking,Li et al. [62],33,22,Feature,2019,266,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+li2019stacking,Li et al. [62],33,22,Feature,2019,266,S1,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+li2019stacking,Li et al. [62],33,22,Feature,2019,266,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+li2019stacking,Li et al. [62],33,22,Feature,2019,266,S3,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+xiang2011cantina+,CANTINA+ [108],34,22,Feature,2011,681,F1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+xiang2011cantina+,CANTINA+ [108],34,22,Feature,2011,681,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+xiang2011cantina+,CANTINA+ [108],34,22,Feature,2011,681,F3,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+xiang2011cantina+,CANTINA+ [108],34,22,Feature,2011,681,F4,Medium,Medium,Medium,High,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+xiang2011cantina+,CANTINA+ [108],34,22,Feature,2011,681,S1,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+xiang2011cantina+,CANTINA+ [108],34,22,Feature,2011,681,S2,Low,Low,Low,Medium,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+xiang2011cantina+,CANTINA+ [108],34,22,Feature,2011,681,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+whittaker2010large,Whittaker et al. [106],35,22,Feature,2010,508,F1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+whittaker2010large,Whittaker et al. [106],35,22,Feature,2010,508,F2,Low,Medium,Low,Medium,text-pair,Low,Medium,yes,6dd08e9927a2265a
+whittaker2010large,Whittaker et al. [106],35,22,Feature,2010,508,F3,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+whittaker2010large,Whittaker et al. [106],35,22,Feature,2010,508,F4,Medium,Medium,Medium,High,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+whittaker2010large,Whittaker et al. [106],35,22,Feature,2010,508,S1,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+whittaker2010large,Whittaker et al. [106],35,22,Feature,2010,508,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+whittaker2010large,Whittaker et al. [106],35,22,Feature,2010,508,S3,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+wang2024phishing,Wang et al. [103],36,22,Similarity,2024,9,F1,Medium,Low,Low,Medium,figure-read,Medium,Low,yes,6dd08e9927a2265a
+wang2024phishing,Wang et al. [103],36,22,Similarity,2024,9,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+wang2024phishing,Wang et al. [103],36,22,Similarity,2024,9,F3,High,High,Low,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+wang2024phishing,Wang et al. [103],36,22,Similarity,2024,9,F4,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+wang2024phishing,Wang et al. [103],36,22,Similarity,2024,9,S1,Medium,High,High,High,figure-read,Medium,High,yes,6dd08e9927a2265a
+wang2024phishing,Wang et al. [103],36,22,Similarity,2024,9,S2,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+wang2024phishing,Wang et al. [103],36,22,Similarity,2024,9,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+liu2022inferring,PhishIntention [65],37,22,Similarity,2022,87,F1,Medium,High,Medium,High,figure-read,Medium,High,yes,6dd08e9927a2265a
+liu2022inferring,PhishIntention [65],37,22,Similarity,2022,87,F2,High,Medium,Medium,High,text-pair,High,Medium,yes,6dd08e9927a2265a
+liu2022inferring,PhishIntention [65],37,22,Similarity,2022,87,F3,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+liu2022inferring,PhishIntention [65],37,22,Similarity,2022,87,F4,Medium,Medium,Medium,High,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+liu2022inferring,PhishIntention [65],37,22,Similarity,2022,87,S1,Medium,High,Medium,High,figure-read,Medium,High,yes,6dd08e9927a2265a
+liu2022inferring,PhishIntention [65],37,22,Similarity,2022,87,S2,High,Medium,Medium,High,text-pair,High,Medium,yes,6dd08e9927a2265a
+liu2022inferring,PhishIntention [65],37,22,Similarity,2022,87,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+teixeira2022catchphish,CatchPhish [99],38,22,Similarity,2022,4,F1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+teixeira2022catchphish,CatchPhish [99],38,22,Similarity,2022,4,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+teixeira2022catchphish,CatchPhish [99],38,22,Similarity,2022,4,F3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+teixeira2022catchphish,CatchPhish [99],38,22,Similarity,2022,4,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+teixeira2022catchphish,CatchPhish [99],38,22,Similarity,2022,4,S1,Low,Medium,Low,Medium,figure-read,Low,Medium,yes,6dd08e9927a2265a
+teixeira2022catchphish,CatchPhish [99],38,22,Similarity,2022,4,S2,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+teixeira2022catchphish,CatchPhish [99],38,22,Similarity,2022,4,S3,High,Low,Low,Low,text-pair,High,Low,yes,6dd08e9927a2265a
+lin2021phishpedia,Phishpedia [63],39,22,Similarity,2021,125,F1,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+lin2021phishpedia,Phishpedia [63],39,22,Similarity,2021,125,F2,High,High,Low,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+lin2021phishpedia,Phishpedia [63],39,22,Similarity,2021,125,F3,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+lin2021phishpedia,Phishpedia [63],39,22,Similarity,2021,125,F4,Medium,Medium,Medium,High,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+lin2021phishpedia,Phishpedia [63],39,22,Similarity,2021,125,S1,Medium,High,Medium,High,figure-read,Medium,High,yes,6dd08e9927a2265a
+lin2021phishpedia,Phishpedia [63],39,22,Similarity,2021,125,S2,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+lin2021phishpedia,Phishpedia [63],39,22,Similarity,2021,125,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+abdelnabi2020visualphishnet,VisualPhishNet [1],40,22,Similarity,2020,181,F1,Medium,Medium,Medium,High,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+abdelnabi2020visualphishnet,VisualPhishNet [1],40,22,Similarity,2020,181,F2,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+abdelnabi2020visualphishnet,VisualPhishNet [1],40,22,Similarity,2020,181,F3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+abdelnabi2020visualphishnet,VisualPhishNet [1],40,22,Similarity,2020,181,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+abdelnabi2020visualphishnet,VisualPhishNet [1],40,22,Similarity,2020,181,S1,Medium,High,Medium,High,figure-read,Medium,High,yes,6dd08e9927a2265a
+abdelnabi2020visualphishnet,VisualPhishNet [1],40,22,Similarity,2020,181,S2,Medium,Medium,Medium,High,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+abdelnabi2020visualphishnet,VisualPhishNet [1],40,22,Similarity,2020,181,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+abeywardena2020triplet,Abeywardena et al. [3],41,22,Similarity,2020,2,F1,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+abeywardena2020triplet,Abeywardena et al. [3],41,22,Similarity,2020,2,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+abeywardena2020triplet,Abeywardena et al. [3],41,22,Similarity,2020,2,F3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+abeywardena2020triplet,Abeywardena et al. [3],41,22,Similarity,2020,2,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+abeywardena2020triplet,Abeywardena et al. [3],41,22,Similarity,2020,2,S1,Medium,High,High,High,figure-read,Medium,High,yes,6dd08e9927a2265a
+abeywardena2020triplet,Abeywardena et al. [3],41,22,Similarity,2020,2,S2,Low,Low,Low,Medium,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+abeywardena2020triplet,Abeywardena et al. [3],41,22,Similarity,2020,2,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+corona2017deltaphish,DeltaPhish [24],42,22,Similarity,2017,107,F1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+corona2017deltaphish,DeltaPhish [24],42,22,Similarity,2017,107,F2,Low,Low,Low,Medium,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+corona2017deltaphish,DeltaPhish [24],42,22,Similarity,2017,107,F3,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+corona2017deltaphish,DeltaPhish [24],42,22,Similarity,2017,107,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+corona2017deltaphish,DeltaPhish [24],42,22,Similarity,2017,107,S1,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+corona2017deltaphish,DeltaPhish [24],42,22,Similarity,2017,107,S2,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+corona2017deltaphish,DeltaPhish [24],42,22,Similarity,2017,107,S3,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+lee2024multimodal,Lee et al. [58],43,22,Identity,2024,10,F1,Medium,High,Low,High,figure-read,Medium,High,yes,6dd08e9927a2265a
+lee2024multimodal,Lee et al. [58],43,22,Identity,2024,10,F2,Medium,Medium,Medium,High,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+lee2024multimodal,Lee et al. [58],43,22,Identity,2024,10,F3,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+lee2024multimodal,Lee et al. [58],43,22,Identity,2024,10,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+lee2024multimodal,Lee et al. [58],43,22,Identity,2024,10,S1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+lee2024multimodal,Lee et al. [58],43,22,Identity,2024,10,S2,High,Medium,Medium,High,text-pair,High,Medium,yes,6dd08e9927a2265a
+lee2024multimodal,Lee et al. [58],43,22,Identity,2024,10,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+koide2024chatphishdetector,ChatPhishDetector [54],44,23,Identity,2024,9,F1,Medium,Medium,Medium,High,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+koide2024chatphishdetector,ChatPhishDetector [54],44,23,Identity,2024,9,F2,Low,Low,Low,Medium,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+koide2024chatphishdetector,ChatPhishDetector [54],44,23,Identity,2024,9,F3,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+koide2024chatphishdetector,ChatPhishDetector [54],44,23,Identity,2024,9,F4,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+koide2024chatphishdetector,ChatPhishDetector [54],44,23,Identity,2024,9,S1,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+koide2024chatphishdetector,ChatPhishDetector [54],44,23,Identity,2024,9,S2,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+koide2024chatphishdetector,ChatPhishDetector [54],44,23,Identity,2024,9,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+tan2023hybrid,Tan et al. [97],45,23,Identity,2023,26,F1,Medium,Low,Low,Medium,text-pair,Medium,Low,yes,6dd08e9927a2265a
+tan2023hybrid,Tan et al. [97],45,23,Identity,2023,26,F2,Low,Low,Low,Medium,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+tan2023hybrid,Tan et al. [97],45,23,Identity,2023,26,F3,High,Medium,Medium,Medium,text-pair,High,Medium,yes,6dd08e9927a2265a
+tan2023hybrid,Tan et al. [97],45,23,Identity,2023,26,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+tan2023hybrid,Tan et al. [97],45,23,Identity,2023,26,S1,High,High,High,Medium,agree-text-pair,High,High,yes,6dd08e9927a2265a
+tan2023hybrid,Tan et al. [97],45,23,Identity,2023,26,S2,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+tan2023hybrid,Tan et al. [97],45,23,Identity,2023,26,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+chiew2015utilisation,Chiew et al. [20],46,23,Identity,2015,188,F1,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+chiew2015utilisation,Chiew et al. [20],46,23,Identity,2015,188,F2,High,High,Medium,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+chiew2015utilisation,Chiew et al. [20],46,23,Identity,2015,188,F3,High,High,Medium,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+chiew2015utilisation,Chiew et al. [20],46,23,Identity,2015,188,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+chiew2015utilisation,Chiew et al. [20],46,23,Identity,2015,188,S1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+chiew2015utilisation,Chiew et al. [20],46,23,Identity,2015,188,S2,Low,Low,Low,Medium,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+chiew2015utilisation,Chiew et al. [20],46,23,Identity,2015,188,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+prasad2024phiusiil,PhiUSIIL [81],47,23,Hybrid,2024,47,F1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+prasad2024phiusiil,PhiUSIIL [81],47,23,Hybrid,2024,47,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+prasad2024phiusiil,PhiUSIIL [81],47,23,Hybrid,2024,47,F3,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+prasad2024phiusiil,PhiUSIIL [81],47,23,Hybrid,2024,47,F4,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+prasad2024phiusiil,PhiUSIIL [81],47,23,Hybrid,2024,47,S1,High,High,Medium,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+prasad2024phiusiil,PhiUSIIL [81],47,23,Hybrid,2024,47,S2,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+prasad2024phiusiil,PhiUSIIL [81],47,23,Hybrid,2024,47,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+li2024knowphish,KnowPhish [61],48,23,Hybrid,2024,25,F1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+li2024knowphish,KnowPhish [61],48,23,Hybrid,2024,25,F2,Low,Medium,Low,Medium,text-pair,Low,Medium,yes,6dd08e9927a2265a
+li2024knowphish,KnowPhish [61],48,23,Hybrid,2024,25,F3,High,High,Low,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+li2024knowphish,KnowPhish [61],48,23,Hybrid,2024,25,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+li2024knowphish,KnowPhish [61],48,23,Hybrid,2024,25,S1,High,Medium,Medium,High,text-pair,High,Medium,yes,6dd08e9927a2265a
+li2024knowphish,KnowPhish [61],48,23,Hybrid,2024,25,S2,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+li2024knowphish,KnowPhish [61],48,23,Hybrid,2024,25,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+liu2024less,PhishLLM [64],49,23,Hybrid,2024,8,F1,Medium,High,Medium,High,figure-read,Medium,High,yes,6dd08e9927a2265a
+liu2024less,PhishLLM [64],49,23,Hybrid,2024,8,F2,Medium,Low,Low,High,text-pair,Medium,Low,yes,6dd08e9927a2265a
+liu2024less,PhishLLM [64],49,23,Hybrid,2024,8,F3,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+liu2024less,PhishLLM [64],49,23,Hybrid,2024,8,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+liu2024less,PhishLLM [64],49,23,Hybrid,2024,8,S1,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+liu2024less,PhishLLM [64],49,23,Hybrid,2024,8,S2,High,Medium,Medium,High,text-pair,High,Medium,yes,6dd08e9927a2265a
+liu2024less,PhishLLM [64],49,23,Hybrid,2024,8,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+liu2023knowledge,DynaPhish [66],50,23,Hybrid,2023,15,F1,Medium,Medium,Medium,High,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+liu2023knowledge,DynaPhish [66],50,23,Hybrid,2023,15,F2,Medium,High,Low,High,figure-read,Medium,High,yes,6dd08e9927a2265a
+liu2023knowledge,DynaPhish [66],50,23,Hybrid,2023,15,F3,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+liu2023knowledge,DynaPhish [66],50,23,Hybrid,2023,15,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+liu2023knowledge,DynaPhish [66],50,23,Hybrid,2023,15,S1,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+liu2023knowledge,DynaPhish [66],50,23,Hybrid,2023,15,S2,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+liu2023knowledge,DynaPhish [66],50,23,Hybrid,2023,15,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+van2021combining,Dooremaal et al. [100],51,23,Hybrid,2021,37,F1,Medium,Low,Low,Medium,text-pair,Medium,Low,yes,6dd08e9927a2265a
+van2021combining,Dooremaal et al. [100],51,23,Hybrid,2021,37,F2,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+van2021combining,Dooremaal et al. [100],51,23,Hybrid,2021,37,F3,Low,Low,Low,High,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+van2021combining,Dooremaal et al. [100],51,23,Hybrid,2021,37,F4,Medium,Medium,Medium,High,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+van2021combining,Dooremaal et al. [100],51,23,Hybrid,2021,37,S1,Low,Medium,Medium,Medium,figure-read,Low,Medium,yes,6dd08e9927a2265a
+van2021combining,Dooremaal et al. [100],51,23,Hybrid,2021,37,S2,Low,Low,Low,Medium,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+van2021combining,Dooremaal et al. [100],51,23,Hybrid,2021,37,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+rao2020two,BlackPhish [85],52,23,Hybrid,2020,64,F1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+rao2020two,BlackPhish [85],52,23,Hybrid,2020,64,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+rao2020two,BlackPhish [85],52,23,Hybrid,2020,64,F3,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+rao2020two,BlackPhish [85],52,23,Hybrid,2020,64,F4,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+rao2020two,BlackPhish [85],52,23,Hybrid,2020,64,S1,Medium,High,High,High,figure-read,Medium,High,yes,6dd08e9927a2265a
+rao2020two,BlackPhish [85],52,23,Hybrid,2020,64,S2,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+rao2020two,BlackPhish [85],52,23,Hybrid,2020,64,S3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+zhou2020tear,PhishFencing [114],53,23,Hybrid,2020,2,F1,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+zhou2020tear,PhishFencing [114],53,23,Hybrid,2020,2,F2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+zhou2020tear,PhishFencing [114],53,23,Hybrid,2020,2,F3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+zhou2020tear,PhishFencing [114],53,23,Hybrid,2020,2,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+zhou2020tear,PhishFencing [114],53,23,Hybrid,2020,2,S1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+zhou2020tear,PhishFencing [114],53,23,Hybrid,2020,2,S2,Medium,Medium,Low,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+zhou2020tear,PhishFencing [114],53,23,Hybrid,2020,2,S3,High,High,High,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+ding2019keyword,Ding et al. [29],54,23,Hybrid,2019,83,F1,Medium,High,Medium,High,figure-read,Medium,High,yes,6dd08e9927a2265a
+ding2019keyword,Ding et al. [29],54,23,Hybrid,2019,83,F2,Low,Low,Low,High,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+ding2019keyword,Ding et al. [29],54,23,Hybrid,2019,83,F3,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+ding2019keyword,Ding et al. [29],54,23,Hybrid,2019,83,F4,High,High,Medium,High,agree-text-pair,High,High,yes,6dd08e9927a2265a
+ding2019keyword,Ding et al. [29],54,23,Hybrid,2019,83,S1,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+ding2019keyword,Ding et al. [29],54,23,Hybrid,2019,83,S2,Medium,Medium,Medium,High,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+ding2019keyword,Ding et al. [29],54,23,Hybrid,2019,83,S3,Low,Low,Medium,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+he2011efficient,He et al. [41],55,23,Hybrid,2011,190,F1,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+he2011efficient,He et al. [41],55,23,Hybrid,2011,190,F2,Low,Low,Low,Medium,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+he2011efficient,He et al. [41],55,23,Hybrid,2011,190,F3,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+he2011efficient,He et al. [41],55,23,Hybrid,2011,190,F4,Medium,Medium,Medium,Medium,agree-text-pair,Medium,Medium,yes,6dd08e9927a2265a
+he2011efficient,He et al. [41],55,23,Hybrid,2011,190,S1,Medium,High,Low,High,figure-read,Medium,High,yes,6dd08e9927a2265a
+he2011efficient,He et al. [41],55,23,Hybrid,2011,190,S2,Low,Low,Low,Low,agree-text-pair,Low,Low,yes,6dd08e9927a2265a
+he2011efficient,He et al. [41],55,23,Hybrid,2011,190,S3,Low,Medium,Low,Medium,text-pair,Low,Medium,yes,6dd08e9927a2265a

@@ -1,0 +1,19 @@
+study_key_or_label,metric,draft,final,class,record_basis
+WebPhish,S3,Low,High,deployment feasibility inferred (rubric application),expert: client side deployment feasible; both models Low
+DEPHIDES,S3,Low,High,deployment feasibility inferred (rubric application),expert same sentence; models split (o4-mini High; Gemini Low); arbitrator Low
+Geest,S3,Low,High,deployment feasibility inferred (rubric application),expert same sentence; both models Low
+LSD,S3,Low,High,deployment feasibility inferred (rubric application),expert same sentence; both models Low
+Tiny-BERT,S3,Low,High,deployment feasibility inferred (rubric application),expert same sentence; both models Low
+Xiao,S3,Low,High,deployment feasibility inferred (rubric application),expert same sentence; both models Low
+CatchPhish,S3,Low,High,deployment feasibility inferred (rubric application),expert same sentence plus low-resource-device statement absent from draft rationale
+He et al. [41],S3,Medium,Low,category-boundary reading,domain plus keywords sent to search engine vs no full URL or page content
+Wang,S1,High,Medium,static list or random-split discounted,see released manual_reasoning
+PhishIntention,S1,High,Medium,static list or random-split discounted,see released manual_reasoning
+Phishpedia,S1,High,Medium,static list or random-split discounted,see released manual_reasoning
+VisualPhishNet,S1,High,Medium,static list or random-split discounted,see released manual_reasoning
+Abeywardena,S1,High,Medium,static list or random-split discounted,see released manual_reasoning
+BlackPhish,S1,High,Medium,static list or random-split discounted,see released manual_reasoning
+He et al. [41],S1,High,Medium,static list or random-split discounted,see released manual_reasoning
+CatchPhish,S1,Medium,Low,static list or random-split discounted,random split; no adaptive learning
+Dooremaal,S1,Medium,Low,static list or random-split discounted,random split; no adaptive learning
+KnowPhish,S1,Medium,High,category-boundary reading,expert cites automatic knowledge update and multi-period datasets

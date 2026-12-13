@@ -1,0 +1,7 @@
+target,estimate,ci_lo,ci_hi
+pooled_unw,0.832,0.776,0.883
+pooled_w,0.841,0.79,0.888
+cond_unw,0.788,0.715,0.849
+cond_w,0.806,0.744,0.861
+mean_metric_unw,0.779,0.701,0.843
+mean_metric_w,0.806,0.737,0.861

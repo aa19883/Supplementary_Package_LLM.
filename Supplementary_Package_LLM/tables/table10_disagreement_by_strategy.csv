@@ -1,0 +1,7 @@
+group,papers,disagreements,rate
+Feature,35,13,0.0531
+Similarity,7,11,0.2245
+Identity,4,4,0.1429
+Hybrid,9,12,0.1905
+rate_ratio_nonfeature_vs_feature,,,3.635
+raw_count_ratio,,,2.077
